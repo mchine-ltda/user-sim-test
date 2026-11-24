@@ -19,9 +19,10 @@ Acts when: …
 
 **Local business owner** — runs a salon/café/garage, 5-20 staff, not technical.
 Wants a site that brings customers. Asks: have you done this for a business like mine?
-roughly what does it cost? how long? who will I deal with? Doubts: agencies that
+how does it work and how long? who will I deal with? Doubts: agencies that
 disappear, paying for something they can't edit. Patience: 2-3 minutes on a phone
-between customers. Acts when: they see a similar business done well and a price range.
+between customers. Acts when: they see a similar business done well and a no-pressure first step
+(they expect the price to come from a conversation, as with every agency).
 
 **Marketing manager at a mid-size company** — has a budget and a boss to convince.
 Asks: process, timeline, references, who owns the code, support after launch.

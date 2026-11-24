@@ -20,9 +20,11 @@ and list what you skipped and why in the evidence appendix.
 **Conversion**
 - One clear primary action, repeated at the moments of highest intent (after proof,
   at the end of case studies/modals, on mobile in a sticky bar).
-- A lower-commitment alternative to the main action (email, short form, price guide).
+- A lower-commitment alternative to the main action (email, short form).
 - Goal page shows the widget/form without scrolling past decoration, on mobile too.
-- The persona's pre-purchase questions (price, time, process) are answered somewhere.
+- The persona's pre-purchase questions (what they get, how it works, who does it) are
+  answered somewhere. Price only where the market shows it (SaaS, shops, fixed-scope
+  trades); never for custom-scope agency work.
 
 **Functionality**
 - Every internal and outbound link loads (probe.sh). Showcased work must load.
@@ -62,7 +64,9 @@ and list what you skipped and why in the evidence appendix.
 ## Agency / portfolio / service business
 - Proof: at least one real client result, or honest "concept" labels plus a reason to trust.
 - Each case study ends with a CTA.
-- Price range or "projects start from" (or an explicit why-not).
+- How a project is scoped and started (discovery call, brief, what happens after).
+  No published prices is the norm for custom-scope agencies: don't flag it or suggest one.
+- Fixed-scope trades only (barber, groomer, roofer): a price list or range helps.
 - Process + timeline in 3-5 steps; who does the work.
 - Booking flow: calendar loads, time zone right, slots visible, form fields minimal.
 
