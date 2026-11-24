@@ -30,7 +30,7 @@ A report in a fixed order, so runs can be compared over time:
 | 1 Tools | Built-in browser → Claude in Chrome → Playwright; iOS Simulator for apps; Bash for CLIs |
 | 2 First impression | 5-second test above the fold, as the persona |
 | 3 Free browse | Scrolls everything, opens every modal and outbound link, keeps a journal |
-| 4 Task runs | 3-5 real jobs for that persona (find proof, find price, book, sign up…) |
+| 4 Task runs | 3-5 real jobs for that persona (find proof, find who they are, book, sign up…) |
 | 5 Breakage sweep | `probe.sh` (links, robots, sitemap, 404, headers), console, keyboard |
 | 6 Mobile pass | 375×812: sticky CTA, goal widget visible, tap targets, overflow |
 | 7 Quality checks | `page-audit.js`: a11y, performance, SEO/meta, trust, legal, consistency |
